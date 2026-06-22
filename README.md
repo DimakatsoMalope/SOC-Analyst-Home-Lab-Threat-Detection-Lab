@@ -70,6 +70,8 @@ Investigate alerts through:
 
 The environment consists of:
 
+![lab architecture](screenshots/arch.png).
+
 ### Log Sources
 
 #### Windows Systems
@@ -84,6 +86,12 @@ Monitored Windows Security Events:
 | 4726     | User Account Deleted         |
 | 4728     | User Added to Security Group |
 | 1102     | Audit Logs Cleared           |
+
+![Successful Logon](screenshots/event4624.PNG).
+![Failed Logon](screenshots/event4625.PNG).
+![ User Account Created](screenshots/event4720.PNG).
+![events](screenshots/event_codes.PNG).
+![all_events](screenshots/event_codes.PNG).
 
 #### Linux Systems
 
